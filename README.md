@@ -1,6 +1,6 @@
 # Vishnu Koushik · Interface studies
 
-Independent Figma studies by Vishnu Koushik. Seven familiar mobile interfaces and one illustration exercise.
+Independent Figma studies by Vishnu Koushik. Eight familiar mobile interfaces and one illustration exercise.
 
 ## Swiggy
 
@@ -69,6 +69,14 @@ A mobile video layout pairs scrolling content with fixed navigation.
 ### Auto layout
 
 ![YouTube — Auto layout](previews/youtube.png)
+
+## Uber
+
+A recreation of the Uber home screen using Figma auto layout to arrange the destination search and recent places.
+
+### Auto layout
+
+![Uber home screen — Auto layout](previews/uber.png)
 
 ## Animal encyclopedia
 
