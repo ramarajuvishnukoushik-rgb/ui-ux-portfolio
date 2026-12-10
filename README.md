@@ -1,6 +1,6 @@
 # Vishnu Koushik · Interface studies
 
-Independent Figma studies by Vishnu Koushik. Eight familiar mobile interfaces and one illustration exercise.
+Independent Figma studies by Vishnu Koushik. Nine familiar mobile interfaces and one illustration exercise.
 
 ## Swiggy
 
@@ -77,6 +77,14 @@ A recreation of the Uber home screen using Figma auto layout to arrange the dest
 ### Auto layout
 
 ![Uber home screen — Auto layout](previews/uber.png)
+
+## Amazon
+
+An Amazon shopping home screen built with Figma auto layout, featuring category shortcuts, search, and same-day delivery cards.
+
+### Auto layout
+
+![Amazon shopping home screen — Auto layout](previews/amazon.png)
 
 ## Animal encyclopedia
 
