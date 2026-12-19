@@ -1,6 +1,22 @@
 # Vishnu Koushik · Interface studies
 
-Independent Figma studies by Vishnu Koushik. Nine familiar mobile interfaces and one illustration exercise.
+Independent Figma studies by Vishnu Koushik. Eleven mobile interfaces and one illustration exercise.
+
+## AbhiBus
+
+The bus booking screen groups the route, travel date and trip preferences above the Search Buses button.
+
+### Auto layout
+
+![AbhiBus booking screen with route fields and a date selector](previews/abhibus.png)
+
+## Myntra
+
+The shopping home screen places search and category shortcuts above a featured watch and brand offers.
+
+### Auto layout
+
+![Myntra home screen with shopping categories and a featured Fossil watch](previews/myntra.png)
 
 ## Swiggy
 
